@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900">
+<rect width="1400" height="900" fill="#F1F5F4"/>
+<g font-family="Arial,Microsoft YaHei,sans-serif">
+<text x="48" y="54" font-size="28" font-weight="700" fill="#18363B">FacadeKit    /    结构包围盒</text>
+<text x="702" y="53" font-size="21" font-weight="600" fill="#146B67">X   1300       Y   2050       Z   1650     mm</text>
+<rect x="48" y="92" width="640" height="352" rx="9" fill="white"/>
+<text x="74" y="128" font-size="18" font-weight="600" fill="#19343C">01    前视    XZ</text>
+<rect x="280.73" y="176.18" width="14.55" height="229.82" stroke="#81959C" stroke-width="0.85" fill="none" opacity="0.5"/>
+<rect x="280.73" y="176.18" width="14.55" height="229.82" stroke="#81959C" stroke-width="0.85" fill="none" opacity="0.5"/>
+<rect x="440.73" y="176.18" width="14.55" height="229.82" stroke="#81959C" stroke-width="0.85" fill="none" opacity="0.5"/>
+<rect x="440.73" y="176.18" width="14.55" height="229.82" stroke="#81959C" stroke-width="0.85" fill="none" opacity="0.5"/>
+<rect x="280.73" y="392.91" width="14.55" height="13.09" stroke="#81959C" stroke-width="0.85" fill="none" opacity="0.5"/>
+<rect x="440.73" y="392.91" width="14.55" height="13.09" stroke="#81959C" stroke-width="0.85" fill="none" opacity="0.5"/>
+<rect x="280.73" y="176.18" width="14.55" height="13.09" stroke="#81959C" stroke-width="0.85" fill="none" opacity="0.5"/>
+<rect x="440.73" y="176.18" width="14.55" height="13.09" stroke="#81959C" stroke-width="0.85" fill="none" opacity="0.5"/>
+<rect x="282.18" y="189.27" width="11.64" height="203.64" stroke="#81959C" stroke-width="0.85" fill="none" opacity="0.5"/>
+<rect x="442.18" y="189.27" width="11.64" height="203.64" stroke="#81959C" stroke-width="0.85" fill="none" opacity="0.5"/>
+<rect x="295.27" y="176.18" width="145.45" height="229.82" stroke="#81959C" stroke-width="0.85" fill="none" opacity="0.5"/>
+<rect x="295.27" y="176.18" width="145.45" height="32.00" stroke="#81959C" stroke-width="0.85" fill="none" opacity="0.5"/>
+<rect x="273.45" y="166.00" width="189.09" height="10.18" stroke="#81959C" stroke-width="0.85" fill="none" opacity="0.5"/>
+<rect x="295.27" y="381.56" width="145.45" height="24.44" stroke="#81959C" stroke-width="0.85" fill="none" opacity="0.5"/>
+<rect x="295.27" y="356.84" width="145.45" height="24.44" stroke="#81959C" stroke-width="0.85" fill="none" opacity="0.5"/>
+<rect x="295.27" y="332.11" width="145.45" height="24.44" stroke="#81959C" stroke-width="0.85" fill="none" opacity="0.5"/>
+<rect x="295.27" y="307.38" width="145.45" height="24.44" stroke="#81959C" stroke-width="0.85" fill="none" opacity="0.5"/>
+<rect x="295.27" y="282.65" width="145.45" height="24.44" stroke="#81959C" stroke-width="0.85" fill="none" opacity="0.5"/>
+<rect x="295.27" y="257.93" width="145.45" height="24.44" stroke="#81959C" stroke-width="0.85" fill="none" opacity="0.5"/>
+<rect x="295.27" y="233.20" width="145.45" height="24.44" stroke="#81959C" stroke-width="0.85" fill="none" opacity="0.5"/>
+<rect x="295.27" y="208.47" width="145.45" height="24.44" stroke="#81959C" stroke-width="0.85" fill="none" opacity="0.5"/>
+<rect x="280.73" y="176.18" width="174.55" height="229.82" stroke="#146B67" stroke-width="1.8" fill="none" opacity="0.88"/>
+<rect x="282.18" y="176.18" width="171.64" height="229.82" stroke="#DB7037" stroke-width="1.8" fill="none" opacity="0.88"/>
+<rect x="273.45" y="166.00" width="189.09" height="10.18" stroke="#3975BE" stroke-width="1.8" fill="none" opacity="0.88"/>
+<rect x="295.27" y="208.47" width="145.45" height="197.53" stroke="#8E58A8" stroke-width="1.8" fill="none" opacity="0.88"/>
+<rect x="273.45" y="166.00" width="189.09" height="240.00" stroke="#19343C" stroke-width="1" fill="none" opacity="0.5"/>
+<rect x="712" y="92" width="640" height="352" rx="9" fill="white"/>
+<text x="738" y="128" font-size="18" font-weight="600" fill="#19343C">02    右视    YZ</text>
+<rect x="912.00" y="176.18" width="14.55" height="229.82" stroke="#81959C" stroke-width="0.85" fill="none" opacity="0.5"/>
+<rect x="1159.27" y="176.18" width="14.55" height="229.82" stroke="#81959C" stroke-width="0.85" fill="none" opacity="0.5"/>
+<rect x="912.00" y="176.18" width="14.55" height="229.82" stroke="#81959C" stroke-width="0.85" fill="none" opacity="0.5"/>
+<rect x="1159.27" y="176.18" width="14.55" height="229.82" stroke="#81959C" stroke-width="0.85" fill="none" opacity="0.5"/>
+<rect x="926.55" y="392.91" width="232.73" height="13.09" stroke="#81959C" stroke-width="0.85" fill="none" opacity="0.5"/>
+<rect x="926.55" y="392.91" width="232.73" height="13.09" stroke="#81959C" stroke-width="0.85" fill="none" opacity="0.5"/>
+<rect x="926.55" y="176.18" width="232.73" height="13.09" stroke="#81959C" stroke-width="0.85" fill="none" opacity="0.5"/>
+<rect x="926.55" y="176.18" width="232.73" height="13.09" stroke="#81959C" stroke-width="0.85" fill="none" opacity="0.5"/>
+<rect x="926.55" y="189.27" width="232.73" height="203.64" stroke="#81959C" stroke-width="0.85" fill="none" opacity="0.5"/>
+<rect x="926.55" y="189.27" width="232.73" height="203.64" stroke="#81959C" stroke-width="0.85" fill="none" opacity="0.5"/>
+<rect x="1160.73" y="176.18" width="11.64" height="229.82" stroke="#81959C" stroke-width="0.85" fill="none" opacity="0.5"/>
+<rect x="914.91" y="176.18" width="11.64" height="32.00" stroke="#81959C" stroke-width="0.85" fill="none" opacity="0.5"/>
+<rect x="882.91" y="166.00" width="298.18" height="10.18" stroke="#81959C" stroke-width="0.85" fill="none" opacity="0.5"/>
+<rect x="920.00" y="381.56" width="5.09" height="24.44" stroke="#81959C" stroke-width="0.85" fill="none" opacity="0.5"/>
+<rect x="920.00" y="356.84" width="5.09" height="24.44" stroke="#81959C" stroke-width="0.85" fill="none" opacity="0.5"/>
+<rect x="920.00" y="332.11" width="5.09" height="24.44" stroke="#81959C" stroke-width="0.85" fill="none" opacity="0.5"/>
+<rect x="920.00" y="307.38" width="5.09" height="24.44" stroke="#81959C" stroke-width="0.85" fill="none" opacity="0.5"/>
+<rect x="920.00" y="282.65" width="5.09" height="24.44" stroke="#81959C" stroke-width="0.85" fill="none" opacity="0.5"/>
+<rect x="920.00" y="257.93" width="5.09" height="24.44" stroke="#81959C" stroke-width="0.85" fill="none" opacity="0.5"/>
+<rect x="920.00" y="233.20" width="5.09" height="24.44" stroke="#81959C" stroke-width="0.85" fill="none" opacity="0.5"/>
+<rect x="920.00" y="208.47" width="5.09" height="24.44" stroke="#81959C" stroke-width="0.85" fill="none" opacity="0.5"/>
+<rect x="912.00" y="176.18" width="261.82" height="229.82" stroke="#146B67" stroke-width="1.8" fill="none" opacity="0.88"/>
+<rect x="914.91" y="176.18" width="257.45" height="229.82" stroke="#DB7037" stroke-width="1.8" fill="none" opacity="0.88"/>
+<rect x="882.91" y="166.00" width="298.18" height="10.18" stroke="#3975BE" stroke-width="1.8" fill="none" opacity="0.88"/>
+<rect x="920.00" y="208.47" width="5.09" height="197.53" stroke="#8E58A8" stroke-width="1.8" fill="none" opacity="0.88"/>
+<rect x="882.91" y="166.00" width="298.18" height="240.00" stroke="#19343C" stroke-width="1" fill="none" opacity="0.5"/>
+<rect x="48" y="464" width="640" height="352" rx="9" fill="white"/>
+<text x="74" y="500" font-size="18" font-weight="600" fill="#19343C">03    俯视    XY</text>
+<rect x="297.76" y="742.88" width="11.71" height="11.71" stroke="#81959C" stroke-width="0.85" fill="none" opacity="0.5"/>
+<rect x="297.76" y="543.85" width="11.71" height="11.71" stroke="#81959C" stroke-width="0.85" fill="none" opacity="0.5"/>
+<rect x="426.54" y="742.88" width="11.71" height="11.71" stroke="#81959C" stroke-width="0.85" fill="none" opacity="0.5"/>
+<rect x="426.54" y="543.85" width="11.71" height="11.71" stroke="#81959C" stroke-width="0.85" fill="none" opacity="0.5"/>
+<rect x="297.76" y="555.56" width="11.71" height="187.32" stroke="#81959C" stroke-width="0.85" fill="none" opacity="0.5"/>
+<rect x="426.54" y="555.56" width="11.71" height="187.32" stroke="#81959C" stroke-width="0.85" fill="none" opacity="0.5"/>
+<rect x="297.76" y="555.56" width="11.71" height="187.32" stroke="#81959C" stroke-width="0.85" fill="none" opacity="0.5"/>
+<rect x="426.54" y="555.56" width="11.71" height="187.32" stroke="#81959C" stroke-width="0.85" fill="none" opacity="0.5"/>
+<rect x="298.93" y="555.56" width="9.37" height="187.32" stroke="#81959C" stroke-width="0.85" fill="none" opacity="0.5"/>
+<rect x="427.71" y="555.56" width="9.37" height="187.32" stroke="#81959C" stroke-width="0.85" fill="none" opacity="0.5"/>
+<rect x="309.46" y="545.02" width="117.07" height="9.37" stroke="#81959C" stroke-width="0.85" fill="none" opacity="0.5"/>
+<rect x="309.46" y="742.88" width="117.07" height="9.37" stroke="#81959C" stroke-width="0.85" fill="none" opacity="0.5"/>
+<rect x="291.90" y="538.00" width="152.20" height="240.00" stroke="#81959C" stroke-width="0.85" fill="none" opacity="0.5"/>
+<rect x="309.46" y="744.05" width="117.07" height="4.10" stroke="#81959C" stroke-width="0.85" fill="none" opacity="0.5"/>
+<rect x="309.46" y="744.05" width="117.07" height="4.10" stroke="#81959C" stroke-width="0.85" fill="none" opacity="0.5"/>
+<rect x="309.46" y="744.05" width="117.07" height="4.10" stroke="#81959C" stroke-width="0.85" fill="none" opacity="0.5"/>
+<rect x="309.46" y="744.05" width="117.07" height="4.10" stroke="#81959C" stroke-width="0.85" fill="none" opacity="0.5"/>
+<rect x="309.46" y="744.05" width="117.07" height="4.10" stroke="#81959C" stroke-width="0.85" fill="none" opacity="0.5"/>
+<rect x="309.46" y="744.05" width="117.07" height="4.10" stroke="#81959C" stroke-width="0.85" fill="none" opacity="0.5"/>
+<rect x="309.46" y="744.05" width="117.07" height="4.10" stroke="#81959C" stroke-width="0.85" fill="none" opacity="0.5"/>
+<rect x="309.46" y="744.05" width="117.07" height="4.10" stroke="#81959C" stroke-width="0.85" fill="none" opacity="0.5"/>
+<rect x="297.76" y="543.85" width="140.49" height="210.73" stroke="#146B67" stroke-width="1.8" fill="none" opacity="0.88"/>
+<rect x="298.93" y="545.02" width="138.15" height="207.22" stroke="#DB7037" stroke-width="1.8" fill="none" opacity="0.88"/>
+<rect x="291.90" y="538.00" width="152.20" height="240.00" stroke="#3975BE" stroke-width="1.8" fill="none" opacity="0.88"/>
+<rect x="309.46" y="744.05" width="117.07" height="4.10" stroke="#8E58A8" stroke-width="1.8" fill="none" opacity="0.88"/>
+<rect x="291.90" y="538.00" width="152.20" height="240.00" stroke="#19343C" stroke-width="1" fill="none" opacity="0.5"/>
+<text x="730" y="501" font-size="18" font-weight="600" fill="#19343C">04    顶层对象按图层统计</text>
+<text x="732" y="544" font-size="17" font-weight="400" fill="#146B67">■</text>
+<text x="766" y="544" font-size="16" font-weight="400" fill="#19343C">龙骨</text>
+<text x="1255" y="544" font-size="16" font-weight="600" fill="#146B67">8</text>
+<text x="732" y="576" font-size="17" font-weight="400" fill="#DB7037">■</text>
+<text x="766" y="576" font-size="16" font-weight="400" fill="#19343C">钣金</text>
+<text x="1255" y="576" font-size="16" font-weight="600" fill="#146B67">4</text>
+<text x="732" y="608" font-size="17" font-weight="400" fill="#3975BE">■</text>
+<text x="766" y="608" font-size="16" font-weight="400" fill="#19343C">铝瓦</text>
+<text x="1255" y="608" font-size="16" font-weight="600" fill="#146B67">1</text>
+<text x="732" y="640" font-size="17" font-weight="400" fill="#8E58A8">■</text>
+<text x="766" y="640" font-size="16" font-weight="400" fill="#19343C">卷帘门</text>
+<text x="1255" y="640" font-size="16" font-weight="600" fill="#146B67">8</text>
+<text x="48" y="864" font-size="16" font-weight="400" fill="#506871">单位 mm    /    视图独立缩放    /    灰色为 21 个抽样对象的包围盒，彩色为各层范围。不可据此判断间隙或加工尺寸。</text>
+</g></svg>

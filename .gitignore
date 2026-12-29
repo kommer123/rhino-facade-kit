@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.partial
+*_data/
+*.zip
+*.3dmbak
+*.3dm
+!examples/Demo.3dm
+*.jsonl
+manifest.json
+anchors.json
+layers.json
+blocks.json
+.env*
+.DS_Store
+Thumbs.db
