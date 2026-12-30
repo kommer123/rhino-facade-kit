@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ZJ106.6-A1 三维预览</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#112d4a;background:#f3f7fa;font:16px/1.6 system-ui,sans-serif}
+main{height:100vh;padding:20px;display:grid;place-content:center;text-align:center}
+h1{margin:0;font-size:23px}p{margin:8px 0 16px}a{color:#1257ba;padding:.3em .5em;display:inline-block}
+iframe{border:0;display:block;width:100%;height:100vh}
+</style>
+</head>
+<body>
+<main>
+<h1>ZJ106.6-A1</h1>
+<p id="state">正在从 GitHub 加载三维模型，约 20 MB…</p>
+<nav>
+<a target="_blank" rel="noopener" href="https://github.com/kommer123/rhino-facade-kit/blob/main/zj106/station.stl">带道闸整机</a>
+<a target="_blank" rel="noopener" href="https://github.com/kommer123/rhino-facade-kit/blob/main/zj106/inside.stl">内部总成</a>
+<a target="_blank" rel="noopener" href="https://github.com/kommer123/rhino-facade-kit/blob/main/zj106/press.stl">压缩机</a>
+<a target="_blank" rel="noopener" href="https://github.com/kommer123/rhino-facade-kit/blob/main/zj106/ZJ106.html">离线版文件</a>
+</nav>
+</main>
+<script>
+(async()=>{
+ const msg=document.getElementById('state');
+ const endpoint='https://raw.githubusercontent.com/kommer123/rhino-facade-kit/main/zj106/ZJ106.html';
+ try {
+   const res=await fetch(endpoint,{credentials:'omit',signal:AbortSignal.timeout(90000)});
+   if(!res.ok)throw new Error('HTTP '+res.status);
+   const bytes=await res.arrayBuffer();
+   const hash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)),n=>n.toString(16).padStart(2,'0')).join('');
+   if(hash!=='683079136b702f05fee5dd7e4eff5f6f3619c21c577807393a8e9184d04266ce')throw new Error('模型版本不匹配');
+   const view=document.createElement('iframe');
+   view.title='ZJ106.6-A1 交互模型';
+   view.setAttribute('sandbox','allow-scripts allow-downloads');
+   view.srcdoc=new TextDecoder().decode(bytes);
+   document.body.replaceChildren(view);
+ }catch(e){
+   msg.textContent='当前环境未能加载彩色模型。可点击下方链接，在 GitHub 中旋转查看，或下载离线版。';
+ }
+})();
+</script>
+</body>
+</html>
