@@ -6,6 +6,12 @@
 
 需要已安装 **Rhino 7**，建议更新到最新维护版本。脚本调用 Rhino 自带的 IronPython 2.7 和 RhinoCommon。无需单独安装 Python、Git 或其他插件，运行时无需联网。
 
+## ZJ106 与 ZJ108 三维对照
+
+**[下载双机离线包 · 24.6 MB](https://github.com/kommer123/rhino-facade-kit/raw/refs/heads/main/zj106-zj108/ZJ106-ZJ108-Viewer.zip)**　·　[查看整机、内部剖视和围护分解图](zj106-zj108/)　·　[ZJ106 单机版](zj106/)
+
+解压后用 Chrome 或 Edge 打开 `ZJ106-ZJ108.html`，无需安装 Rhino。两款机型可同步旋转、缩放，也可单独查看。包内附三张高清 PNG。
+
 ## 从下载到第一次导出
 
 1. 点击上方下载链接，或选择 GitHub 的 **Code → Download ZIP**。将整个压缩包解压到固定目录，例如 `D:\RhinoTools\FacadeKit`。
